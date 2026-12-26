@@ -62,7 +62,7 @@ const App: React.FC = () => {
             <a href="https://futures.mntfree.com" className="text-white/60 hover:text-emerald-400 transition-colors">Futures</a>
             <a href="https://property.mntfree.com" className="text-white/60 hover:text-emerald-400 transition-colors">Property</a>
             <a href="https://planner.mntfree.com" className="text-white/60 hover:text-emerald-400 transition-colors">Planner</a>
-            <a href="https://automt.mntfree.com" className="text-white/60 hover:text-emerald-400 transition-colors">AutoMT</a>
+            <a href="https://stockmt.mntfree.com" className="text-white/60 hover:text-emerald-400 transition-colors">StockMT</a>
           </div>
           <div className="text-center">
             <div className="text-white/30 text-xs">© 2026 MnTfree</div>

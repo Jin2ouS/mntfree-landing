@@ -128,12 +128,12 @@ const Hero: React.FC = () => {
           </div>
           <div className="group flex flex-col items-center">
             <a 
-              href="https://automt.mntfree.com" 
+              href="https://stockmt.mntfree.com"
               target="_blank" 
               rel="noopener noreferrer"
               className="w-full flex items-center justify-center py-4 px-6 rounded-2xl bg-white/10 hover:bg-emerald-500/80 hover:text-black border border-white/10 hover:border-emerald-500/30 transition-all duration-200 group-hover:scale-105 transition-transform"
             >
-              <span className="text-sm font-semibold">AutoMT</span>
+              <span className="text-sm font-semibold">StockMT</span>
             </a>
             <span className="text-xs text-white/50 mt-2 min-h-[1.25rem] text-center opacity-0 group-hover:opacity-100 transition-opacity duration-200">자동 매매 시스템</span>
           </div>
